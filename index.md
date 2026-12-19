@@ -21,6 +21,8 @@ My research spans **inference acceleration** (speculative & dynamic decoding), *
 
 <div style="max-height:500px;overflow-y:auto;padding:15px;background-color:#f9f9f9;border-radius:6px;">
   <ul>
+    <li><b><time datetime="2026-12-17" style="color:#b80000;">[Dec 17, 2026]</time></b> 🎉 Our paper <a href="#geotrans"><b>GeoTrans</b></a> on training-free acceleration of world models was accepted at <b>ICLR 2027</b>. Looking forward to seeing everyone in California!</li>
+    <li><b><time datetime="2026-11-12" style="color:#b80000;">[Nov 12, 2026]</time></b> 🚀 We released <a href="https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B" target="_blank" rel="noopener"><b>MNN-Pocket-0.3B</b></a>, a bilingual language model for on-device applications. Its <a href="#mnn-pocket">173 MB INT4 build</a> decodes up to <b>466 tokens/s</b> on an M5 iPad Pro.</li>
     <li><b><font color="#b80000">[Oct, 2026]</font></b> 🎉 <a href="https://arxiv.org/pdf/2605.21195" target="_blank"><b>RankE</b></a> is accepted by <b>NeurIPS 2026</b> — congrats to <a href="https://syjmelody.github.io/" target="_blank">Siyong Jian</a>.</li>
     <li><b><font color="#b80000">[Sep, 2026]</font></b> 🤝 At <b>ECCV 2026</b>, I'll be joining the <b>ECCV 2026 AI Talent Night</b> and the <b>Qingyuan Young Scientist Club Reception &amp; Dinner</b> (Sep 10, Malmö) — hope to see you there! 🙂</li>
     <li><b><font color="#b80000">[Sep, 2026]</font></b> 📢 We present our tutorial <a href="https://einfer-mllm.github.io/Tutorial-ECCV-26" target="_blank"><b>Efficient MLLM Inference via Approximate and Exact Computing</b></a> at <b>ECCV 2026</b> (Sep 8, Malmö, Sweden) — <a href="https://github.com/EInfer-MLLM/Tutorial-ECCV-26" target="_blank"><b>materials</b></a> released, together with a companion <a href="https://github.com/cokeshao/Awesome-Multimodal-Token-Compression" target="_blank"><b>awesome list on multimodal token compression</b></a>.</li>
@@ -85,6 +87,13 @@ My research spans **inference acceleration** (speculative & dynamic decoding), *
 ### Publications 📚 {#publications}
 
 *(Full list on [Google Scholar](https://scholar.google.com/citations?user=jIkHgFAAAAAJ). Selected recent papers below. <sup>✉️</sup> = corresponding author, <sup>🌟</sup> = co-first author.)*
+
+<p id="geotrans">
+  <b>[Paper]</b> &nbsp; <b><a href="https://openreview.net/forum?id=dAvnnDpemh" target="_blank" rel="noopener" style="color:#2a7ce0;text-decoration:none;">GeoTrans: Geometry-Aware State Transport for Training-Free World Model Acceleration</a></b><br>
+  <span class="pub-info"><i><b>ICLR</b>, 2027</i> &nbsp;
+    [<a href="https://openreview.net/forum?id=dAvnnDpemh" target="_blank" rel="noopener" style="color:#2a7ce0;text-decoration:none;">OpenReview</a>]
+  </span>
+</p>
 
 <p>
   <b>[Paper]</b> &nbsp; <b><a href="https://arxiv.org/pdf/2605.21195" target="_blank" style="color:#2a7ce0;text-decoration:none;">RankE: End-to-End Post-Training for Discrete Text-to-Image Generation with Decoder Co-Evolution</a></b><br>
@@ -169,6 +178,19 @@ My research spans **inference acceleration** (speculative & dynamic decoding), *
   </span>
 </p>
 
+### Model Releases 📱 {#model-releases}
+
+<p id="mnn-pocket">
+  <b><a href="https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B" target="_blank" rel="noopener" style="color:#2a7ce0;text-decoration:none;">MNN-Pocket-0.3B</a></b> &nbsp; · &nbsp; <i>MNN Team, 2026</i><br>
+  A general-purpose, instruction-tuned language model for on-device use. It has <b>300M parameters</b> and supports up to <b>32K tokens</b> of context.<br>
+  [<a href="https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B" target="_blank" rel="noopener" style="color:#2a7ce0;text-decoration:none;">Hugging Face</a>]
+  [<a href="https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B-MNN" target="_blank" rel="noopener" style="color:#2a7ce0;text-decoration:none;">INT4 Model</a>]
+  [<a href="https://arxiv.org/abs/2611.12311" target="_blank" rel="noopener" style="color:#2a7ce0;text-decoration:none;">Technical Report</a>]
+</p>
+
+- **On-device inference** — The INT4 (W4A16) MNN build uses quantization-aware training, takes up **173 MB**, and decodes up to **466 tokens/s** on an M5 iPad Pro using Metal, more than twice the 200 tokens/s target.
+- **Chinese and English** — Across 11 benchmarks, MNN-Pocket averaged **50.00**, the highest score among the 300M-class models tested, ahead of several 500M-class models.
+
 ### Academic Service 🤝
 
-- **Conference Reviewer:** ICML (2026), NeurIPS (2026), ECCV (2026), AAAI (2027), ICLR (2027)
+- **Conference Reviewer:** ICML (2026, 2027), NeurIPS (2026), ECCV (2026), AAAI (2027), ICLR (2027), CVPR (2027)
