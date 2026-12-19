@@ -90,7 +90,7 @@ My research spans **inference acceleration** (speculative & dynamic decoding), *
 
 <p id="geotrans">
   <b>[Paper]</b> &nbsp; <b><a href="https://openreview.net/forum?id=dAvnnDpemh" target="_blank" rel="noopener" style="color:#2a7ce0;text-decoration:none;">GeoTrans: Geometry-Aware State Transport for Training-Free World Model Acceleration</a></b><br>
-  <b><a href="https://openreview.net/profile?id=~Ying_Li39" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Ying Li</a></b>, <a href="https://openreview.net/profile?id=~Zixu_Wang14" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Zixu Wang</a>, <a href="https://openreview.net/profile?id=~Zhaode_Wang1" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Zhaode Wang</a>, <a href="https://openreview.net/profile?id=~Zhiwen_Chen1" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Zhiwen Chen</a>, <a href="https://openreview.net/profile?id=~chengfei_lv1" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Chengfei Lv</a>, <a href="https://openreview.net/profile?id=~Huan_Wang3" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Huan Wang</a><br>
+  <b>Ying Li</b>, Zixu Wang, Zhaode Wang, Zhiwen Chen, Chengfei Lv, <a href="https://openreview.net/profile?id=~Huan_Wang3" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Huan Wang</a><br>
   <span class="pub-info"><i><b>ICLR</b>, 2027</i> &nbsp;
     [<a href="https://openreview.net/forum?id=dAvnnDpemh" target="_blank" rel="noopener" style="color:#2a7ce0;text-decoration:none;">OpenReview</a>]
   </span>
