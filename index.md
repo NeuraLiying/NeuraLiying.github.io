@@ -21,7 +21,7 @@ My research spans **inference acceleration** (speculative & dynamic decoding), *
 
 <div style="max-height:500px;overflow-y:auto;padding:15px;background-color:#f9f9f9;border-radius:6px;">
   <ul>
-    <li><b><time datetime="2026-12-17" style="color:#b80000;">[Dec 17, 2026]</time></b> 🎉 Our paper <a href="#geotrans"><b>GeoTrans</b></a> on training-free acceleration of world models was accepted at <b>ICLR 2027</b>. Looking forward to seeing everyone in California!</li>
+    <li><b><time datetime="2026-12-17" style="color:#b80000;">[Dec 17, 2026]</time></b> 🎉 Our paper <a href="#geotrans"><b>GeoTrans</b></a> on training-free acceleration of world models was accepted at <b>ICLR 2027</b>. Looking forward to seeing you in SF!</li>
     <li><b><time datetime="2026-11-12" style="color:#b80000;">[Nov 12, 2026]</time></b> 🚀 We released <a href="https://huggingface.co/taobao-mnn/MNN-Pocket-0.3B" target="_blank" rel="noopener"><b>MNN-Pocket-0.3B</b></a>, a bilingual language model for on-device applications. Its <a href="#mnn-pocket">173 MB INT4 build</a> decodes up to <b>466 tokens/s</b> on an M5 iPad Pro.</li>
     <li><b><font color="#b80000">[Oct, 2026]</font></b> 🎉 <a href="https://arxiv.org/pdf/2605.21195" target="_blank"><b>RankE</b></a> is accepted by <b>NeurIPS 2026</b> — congrats to <a href="https://syjmelody.github.io/" target="_blank">Siyong Jian</a>.</li>
     <li><b><font color="#b80000">[Sep, 2026]</font></b> 🤝 At <b>ECCV 2026</b>, I'll be joining the <b>ECCV 2026 AI Talent Night</b> and the <b>Qingyuan Young Scientist Club Reception &amp; Dinner</b> (Sep 10, Malmö) — hope to see you there! 🙂</li>
@@ -90,6 +90,7 @@ My research spans **inference acceleration** (speculative & dynamic decoding), *
 
 <p id="geotrans">
   <b>[Paper]</b> &nbsp; <b><a href="https://openreview.net/forum?id=dAvnnDpemh" target="_blank" rel="noopener" style="color:#2a7ce0;text-decoration:none;">GeoTrans: Geometry-Aware State Transport for Training-Free World Model Acceleration</a></b><br>
+  <b><a href="https://openreview.net/profile?id=~Ying_Li39" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Ying Li</a></b>, <a href="https://openreview.net/profile?id=~Zixu_Wang14" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Zixu Wang</a>, <a href="https://openreview.net/profile?id=~Zhaode_Wang1" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Zhaode Wang</a>, <a href="https://openreview.net/profile?id=~Zhiwen_Chen1" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Zhiwen Chen</a>, <a href="https://openreview.net/profile?id=~chengfei_lv1" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Chengfei Lv</a>, <a href="https://openreview.net/profile?id=~Huan_Wang3" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">Huan Wang</a><br>
   <span class="pub-info"><i><b>ICLR</b>, 2027</i> &nbsp;
     [<a href="https://openreview.net/forum?id=dAvnnDpemh" target="_blank" rel="noopener" style="color:#2a7ce0;text-decoration:none;">OpenReview</a>]
   </span>
